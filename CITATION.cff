@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: Please cite this software version and its associated research article when using the
+  package.
+type: software
+title: Simulation software and supplementary materials for “Persistence-Anchored AI Force Prediction
+  and Control-Weighted Adaptive Authority for Disturbance-Decoupled Iterative Learning Control”
+version: 1.11.24
+authors:
+- family-names: Ryu
+  given-names: Yeong
+  affiliation: SUNY Farmingdale State College
+- family-names: Li
+  given-names: Wenhai
+  affiliation: SUNY Farmingdale State College
+- family-names: Zhang
+  given-names: Zhou
+  affiliation: SUNY Farmingdale State College
+abstract: This package reproduces simulated force prediction and tracking experiments for disturbance-decoupled
+  iterative learning control. It includes the frozen GRU model, synthetic data, controller implementations,
+  scripts for the 371-command workflow, technical supplement, onsite comparison and verification
+  tools. The Windows 11 workflow uses Ubuntu 24.04 under WSL 2. The study uses no human participant
+  data. The software and scripts are licensed under MIT. The synthetic data, model files, figures
+  and documentation are licensed under CC BY 4.0. Third-party materials retain their own terms.
+license: MIT
+keywords:
+- iterative learning control
+- force prediction
+- adaptive authority
+- quadratic programming
+- gated recurrent unit
+- rehabilitation robotics
+- reproducible simulation
